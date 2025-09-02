@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Platform - Data Science & AI</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">📚 Study Platform</h1>
+            <nav class="nav">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#progress" class="nav-link">Progress</a>
+                <a href="#about" class="nav-link">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section id="home" class="hero">
+            <div class="container">
+                <h2 class="hero-title">Master Data Science & AI</h2>
+                <p class="hero-subtitle">8-week comprehensive study program with interactive quizzes</p>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-number">8</span>
+                        <span class="stat-label">Weeks</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100+</span>
+                        <span class="stat-label">Questions</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">∞</span>
+                        <span class="stat-label">Practice</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="weeks-section">
+            <div class="container">
+                <h3 class="section-title">Study Weeks</h3>
+                <div class="weeks-grid">
+                    <div class="week-card" data-week="1">
+                        <div class="week-number">Week 1</div>
+                        <h4 class="week-title">Data Science & AI Fundamentals</h4>
+                        <p class="week-description">Introduction to Data Science, AI, CLI, GitHub, UV Environment, and Python Basics</p>
+                        <div class="week-topics">
+                            <span class="topic">Data Science</span>
+                            <span class="topic">AI</span>
+                            <span class="topic">Python</span>
+                            <span class="topic">CLI</span>
+                            <span class="topic">GitHub</span>
+                        </div>
+                        <button class="start-btn" onclick="startWeek(1)">Start Learning</button>
+                    </div>
+                    
+                    <div class="week-card" data-week="2">
+                        <div class="week-number">Week 2</div>
+                        <h4 class="week-title">Control Flow, Errors, Linear Algebra & NumPy</h4>
+                        <p class="week-description">Control flow, error handling, linear algebra fundamentals, NumPy operations, and statistics</p>
+                        <div class="week-topics">
+                            <span class="topic">Control Flow</span>
+                            <span class="topic">Error Handling</span>
+                            <span class="topic">Linear Algebra</span>
+                            <span class="topic">NumPy</span>
+                            <span class="topic">Statistics</span>
+                        </div>
+                        <button class="start-btn" onclick="startWeek(2)">Start Learning</button>
+                    </div>
+                    
+                    <div class="week-card" data-week="3">
+                        <div class="week-number">Week 3</div>
+                        <h4 class="week-title">Exploratory Data Analysis (EDA) & Pandas</h4>
+                        <p class="week-description">EDA fundamentals, web scraping, Pandas operations, and data visualization</p>
+                        <div class="week-topics">
+                            <span class="topic">EDA</span>
+                            <span class="topic">Web Scraping</span>
+                            <span class="topic">Pandas</span>
+                            <span class="topic">Data Cleaning</span>
+                            <span class="topic">Visualization</span>
+                        </div>
+                        <button class="start-btn" onclick="startWeek(3)">Start Learning</button>
+                    </div>
+                    
+                    <div class="week-card" data-week="4">
+                        <div class="week-number">Week 4</div>
+                        <h4 class="week-title">Machine Learning Fundamentals</h4>
+                        <p class="week-description">Linear regression, classification algorithms, decision trees, and ensemble methods</p>
+                        <div class="week-topics">
+                            <span class="topic">Linear Regression</span>
+                            <span class="topic">Classification</span>
+                            <span class="topic">Decision Trees</span>
+                            <span class="topic">Ensemble Methods</span>
+                            <span class="topic">Regularization</span>
+                        </div>
+                        <button class="start-btn" onclick="startWeek(4)">Start Learning</button>
+                    </div>
+                    
+                    <div class="week-card" data-week="5">
+                        <div class="week-number">Week 5</div>
+                        <h4 class="week-title">Ensemble Learning & Unsupervised Learning</h4>
+                        <p class="week-description">Hyperparameter tuning, ensemble methods, clustering, and dimensionality reduction</p>
+                        <div class="week-topics">
+                            <span class="topic">GridSearchCV</span>
+                            <span class="topic">Voting</span>
+                            <span class="topic">Stacking</span>
+                            <span class="topic">Gradient Boosting</span>
+                            <span class="topic">Clustering</span>
+                        </div>
+                        <button class="start-btn" onclick="startWeek(5)">Start Learning</button>
+                    </div>
+                    
+                    <div class="week-card" data-week="6">
+                        <div class="week-number">Week 6</div>
+                        <h4 class="week-title">Neural Networks & Deep Learning</h4>
+                        <p class="week-description">MLPs, activation functions, loss functions, optimizers, and Keras implementation</p>
+                        <div class="week-topics">
+                            <span class="topic">MLP</span>
+                            <span class="topic">Activation Functions</span>
+                            <span class="topic">Loss Functions</span>
+                            <span class="topic">Optimizers</span>
+                            <span class="topic">Keras</span>
+                        </div>
+                        <button class="start-btn" onclick="startWeek(6)">Start Learning</button>
+                    </div>
+                    
+                    <div class="week-card" data-week="7">
+                        <div class="week-number">Week 7</div>
+                        <h4 class="week-title">Computer Vision</h4>
+                        <p class="week-description">CNN fundamentals, object detection, YOLO, R-CNN family, and transfer learning</p>
+                        <div class="week-topics">
+                            <span class="topic">CNN</span>
+                            <span class="topic">Object Detection</span>
+                            <span class="topic">YOLO</span>
+                            <span class="topic">R-CNN</span>
+                            <span class="topic">Transfer Learning</span>
+                        </div>
+                        <button class="start-btn" onclick="startWeek(7)">Start Learning</button>
+                    </div>
+                    
+                    <div class="week-card locked" data-week="8">
+                        <div class="week-number">Week 8</div>
+                        <h4 class="week-title">Coming Soon</h4>
+                        <p class="week-description">More content will be added here</p>
+                        <button class="start-btn disabled" disabled>Locked</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="progress" class="progress-section">
+            <div class="container">
+                <h3 class="section-title">Your Progress</h3>
+                <div class="progress-overview">
+                    <div class="progress-circle">
+                        <svg class="progress-ring" width="120" height="120">
+                            <circle class="progress-ring-circle" stroke="#e5e7eb" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                            <circle class="progress-ring-progress" stroke="#3b82f6" stroke-width="8" fill="transparent" r="52" cx="60" cy="60" stroke-dasharray="326.73" stroke-dashoffset="326.73"/>
+                        </svg>
+                        <div class="progress-text">
+                            <span class="progress-percentage">0%</span>
+                            <span class="progress-label">Complete</span>
+                        </div>
+                    </div>
+                    <div class="progress-stats">
+                        <div class="progress-stat">
+                            <span class="stat-value">0</span>
+                            <span class="stat-label">Weeks Completed</span>
+                        </div>
+                        <div class="progress-stat">
+                            <span class="stat-value">0</span>
+                            <span class="stat-label">Questions Answered</span>
+                        </div>
+                        <div class="progress-stat">
+                            <span class="stat-value">0%</span>
+                            <span class="stat-label">Average Score</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Quiz Modal -->
+    <div id="quizModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Week 1 Quiz</h3>
+                <button class="close-btn" onclick="closeQuiz()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="quizContent">
+                    <!-- Quiz content will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Study Platform. Built for learning Data Science & AI.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
